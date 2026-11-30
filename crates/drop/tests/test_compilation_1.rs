@@ -20,9 +20,9 @@ extern fn puts (s: *const u8) i32;
 
     let tokens = tokenize(&code);
     let root = parse(&tokens).expect("Parsing failed");
-    eprintln!("{:#?}", root);
+    // eprintln!("{:#?}", root);
 
     let ir1 = ir1_gen(root);
-    let ir2 = ir2_gen(ir1);
-    eprintln!("{:#?}", ir2);
+    eprintln!("{:#?}", ir1);
+    //let ir2 = ir2_gen(ir1);
 }

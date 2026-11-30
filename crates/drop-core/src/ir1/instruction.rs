@@ -1,5 +1,7 @@
 use drop_util::table::*;
 
+use crate::ir1::block::BlockId;
+
 #[derive(Debug)]
 pub struct FuncDefArg {
     pub name: String,
@@ -30,7 +32,7 @@ pub enum Instruction {
     Number(i64),
     String(String),
     Call(InstructionId, Vec<InstructionId>),
-    Block(Vec<InstructionId>),
+    Block(BlockId),
     Return(Option<InstructionId>),
     Add(InstructionId, InstructionId),
     Sub(InstructionId, InstructionId),

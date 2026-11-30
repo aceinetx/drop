@@ -4,5 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-drop-core = { path = "../drop-core" }
-drop-util = { version = "0.1.0", path = "../drop-util" }
+drop-core = { version = "0.1.0", path = "../drop-core" }
+# drop-util = { version = "0.1.0", path = "../drop-util" }
